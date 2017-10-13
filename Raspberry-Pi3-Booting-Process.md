@@ -6,4 +6,4 @@
 
 **Everything is run on the GPU until kernel.img is loaded on the ARM.**
 
-[RaspberryPi booting prcoess](https://drive.google.com/open?id=0B0RKzH3Okun0Qll6NnliTzdjRTA)
+![RaspberryPi booting prcoess](https://github.com/meetbshah/images/blob/master/Boot_steps.png)
